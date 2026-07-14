@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: deforestation-backend
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:deforestation}
+    username: ${DB_USER:udaychandanreddy}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+inference:
+  service:
+    url: ${INFERENCE_SERVICE_URL:http://localhost:8000}
