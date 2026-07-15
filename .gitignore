@@ -3,12 +3,8 @@ __pycache__/
 *.pyc
 venv/
 
-# ML artifacts (large files, regenerate instead of committing)
+# ML artifacts (large dataset, regenerate instead of committing)
 ml-training/data/
-ml-training/models/*.keras
-ml-training/models/*.json
-inference-service/models/*.keras
-inference-service/models/*.json
 
 # Java
 backend-service/target/
