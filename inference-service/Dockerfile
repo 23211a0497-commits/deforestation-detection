@@ -12,7 +12,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY app/ ./app/
 COPY models/ ./models/
 
-ENV MODEL_PATH=/app/models/resnet50_deforestation.keras
+ENV MODEL_PATH=/app/models/resnet50_deforestation.tflite
 ENV CLASS_NAMES_PATH=/app/models/class_names.json
 
 EXPOSE 8080
